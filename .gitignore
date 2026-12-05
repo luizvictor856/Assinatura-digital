@@ -1,0 +1,4 @@
+*.pem
+*.sig
+*.zip
+__pycache__/
